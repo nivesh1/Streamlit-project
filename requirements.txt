@@ -1,0 +1,8 @@
+scikit-learn
+streamlit
+yfinance   
+pickle
+numpy
+pandas
+seaborn
+matplotlib
